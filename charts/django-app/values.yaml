@@ -1,6 +1,6 @@
 image:
-  repository: 273434037497.dkr.ecr.us-west-2.amazonaws.com/final-devops
-  tag: 'dc6ceff67868'
+  repository: ""
+  tag: pending
   pullPolicy: IfNotPresent
 
 replicaCount: 2
